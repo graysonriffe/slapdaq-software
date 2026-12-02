@@ -1,3 +1,3 @@
-# Slap DAQ Software
+# SlapDAQ Software
 
-This repository contains the software for the Slap DAQ device.
+This repository contains the software for the SlapDAQ device.
